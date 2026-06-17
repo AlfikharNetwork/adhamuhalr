@@ -1,0 +1,1828 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Funtrip Lampung - Open Trip & Private Trip Lampung</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="villa-section.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="watersport-carousel.css">
+    
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="#" class="logo">
+        <span>Funtrip Lampung</span>
+    </a>
+
+    <nav class="navbar">
+        <div id="nav-close" class="fas fa-times"></div>
+
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#destinasi" class="nav-link">Destinasi</a>
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#shop" class="nav-link">Paket Trip</a>
+        <a href="#watersport" class="nav-link">Watersport</a>
+        <a href="#villa" class="nav-link">Villa</a>
+        <a href="#ai-command" class="nav-link">AI Smart</a>
+        
+        
+
+        <a href="https://wa.me/6282281354343" target="_blank" class="book-now">Booking</a>
+    </nav>
+
+    <div class="icons">
+        <div id="menu-btn" class="fas fa-bars"></div>
+    </div>
+
+</header>
+
+<section class="home" id="home" >
+
+        
+ 
+
+    <div class="hero-video-section">
+
+        <img 
+            src="images/1.jpg" 
+            class="hero-video" 
+            id="hero-img" 
+            alt="Funtrip Lampung"
+        >
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="mini-title hero-subtitle">
+                MENYAJIKAN KEINDAHAN ALAM
+            </span>
+
+            <h3 class="hero-title">
+                <span>Mahakarya</span>
+                <span>Pulau Lampung</span>
+            </h3>
+
+            <p class="hero-desc">
+                Dari keajaiban karang Pulau Wayang hingga hutan hujan kuno 
+                Way Kambas, temukan kemewahan sejati dalam petualangan 
+                tak terlupakan bersama Funtrip Lampung.
+            </p>
+            
+            
+
+            <div class="hero-search">
+                <input 
+                    type="text" 
+                    id="tripSearch" 
+                    placeholder="Ke mana Anda ingin pergi? Cari destinasi atau trip..."
+                >
+
+                <button onclick="searchTrip()">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <div class="hero-info-bar">
+                <div class="info-item">
+                    <i class="fas fa-star"></i>
+                    <span>4.9 Rating</span>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <span>25+ Destinasi</span>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-users"></i>
+                    <span>3000+ Traveler</span>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-camera"></i>
+                    <span>Free Dokumentasi</span>
+                </div>
+            </div>
+
+            <div class="hero-gallery-loop">
+                <div class="gallery-track">
+
+                    <img src="images/jalan1.jfif" alt="Trip Funtrip Lampung">
+                    <img src="images/jalan2.jpg" alt="Trip Funtrip Lampung">
+                    <img src="images/jalan3.jpg" alt="Trip Funtrip Lampung">
+                    <img src="images/jalan4.jpg" alt="Trip Funtrip Lampung">
+                    <img src="images/jalan5.jpg" alt="Trip Funtrip Lampung">
+
+                    <!-- DUPLIKAT GAMBAR UNTUK EFEK LOOP -->
+                    <img src="images/jalan1.jfif" alt="Trip Funtrip Lampung">
+                    <img src="images/jalan2.jpg" alt="Trip Funtrip Lampung">
+                    <img src="images/jalan3.jpg" alt="Trip Funtrip Lampung">
+                    <img src="images/jalan4.jpg" alt="Trip Funtrip Lampung">
+                    <img src="images/jalan5.jpg" alt="Trip Funtrip Lampung">
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="category" id="destinasi" >
+
+    <h1 class="villa-heading">Destinasi Favorit</h1>
+
+    <div class="box-container" >
+
+        <div class="box" class="box" data-aos="fade-up-right">
+
+            <div class="video-thumb" onclick="openVideo('videos/wayangv.mp4')" >
+                <img src="images/wayang.png" alt="Pulau Wayang">
+
+                <div class="play-btn">
+                    <i class="fas fa-play"></i>
+                </div>
+            </div>
+
+            <h3>Pulau Wayang</h3>
+
+            <p>
+                Destinasi eksotis dengan gugusan pulau batu,
+                laut biru, dan spot foto terbaik di Lampung.
+            </p>
+
+            <a href="#shop" class="btn">Lihat Paket</a>
+
+        </div>
+
+        <div class="box" class="box" data-aos="fade-up-right">
+
+            <div class="video-thumb" onclick="openVideo('videos/pahawangv.mp4')">
+                <img src="images/pahawang.png" alt="Pulau Pahawang">
+
+                <div class="play-btn">
+                    <i class="fas fa-play"></i>
+                </div>
+            </div>
+
+            <h3>Pulau Pahawang</h3>
+
+            <p>
+                Pilihan favorit untuk snorkeling,
+                island hopping, pantai pasir putih,
+                dan liburan santai.
+            </p>
+
+            <a href="#shop" class="btn">Lihat Paket</a>
+
+        </div>
+
+        <div class="box" data-aos="fade-up-left">
+
+            <div class="video-thumb" onclick="openVideo('videos/sebesiv.mp4')">
+                <img src="images/sebesi.png" alt="Pulau Sebesi Krakatau">
+
+                <div class="play-btn">
+                    <i class="fas fa-play"></i>
+                </div>
+            </div>
+
+            <h3>Pulau Sebesi Krakatau</h3>
+
+            <p>
+                Trip seru menuju Lampung Selatan
+                dengan nuansa alam, laut, pulau,
+                dan view Gunung Krakatau.
+            </p>
+
+            <a href="#shop" class="btn">Lihat Paket</a>
+
+        </div>
+
+        <div class="box" data-aos="fade-up-left">
+
+            <div class="video-thumb" onclick="openVideo('videos/kambasv.mp4')">
+                <img src="images/waykambas.png" alt="Way Kambas">
+
+                <div class="play-btn">
+                    <i class="fas fa-play"></i>
+                </div>
+            </div>
+
+            <h3>Way Kambas</h3>
+
+            <p>
+                Wisata alam dan edukasi yang cocok
+                digabungkan dengan trip Pulau Wayang
+                atau Pahawang.
+            </p>
+
+            <a href="#shop" class="btn">Lihat Paket</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about luxury-about" id="about">
+
+    <div class="about-left">
+
+        <div class="image-card">
+            <img src="images/funtriplogo.png" alt="Funtrip Lampung">
+        </div>
+
+        <div class="about-tags">
+            <span>Open & Private Trip</span>
+            <span>Snorkeling</span>
+            <span>Dokumentasi</span>
+            <span>Gathering</span>
+        </div>
+
+    </div>
+
+    <div class="about-right">
+
+        <span class="about-label">Tentang Funtrip Lampung</span>
+
+        <h2>
+            Jelajahi Kemewahan Alam <br>
+            Lampung Bersama Kami
+        </h2>
+
+        <p>
+            Funtrip Lampung hadir untuk menyajikan pengalaman perjalanan eksklusif,
+            baik open trip maupun private trip, ke destinasi pilihan seperti Pulau Wayang,
+            Pulau Pahawang, Sebesi, Way Kambas, dan Krakatau.
+        </p>
+
+        <div class="story-video-box">
+
+            <h3>Cerita Willie Salim di Pahawang</h3>
+
+            <div class="video-story">
+
+                <video controls poster="images/coverwilie.png">
+                    <source src="videos/wiliesalim.mp4 " type="video/mp4">
+                    Browser kamu tidak mendukung video.
+                </video>
+
+                <div class="video-text">
+                    <h4>Kisah Willie Salim di Pahawang:</h4>
+
+                    <p>
+                        “Awalnya gue kira Pahawang cuma pantai biasa… ternyata vibes-nya beda banget. 
+                        Airnya bening, suasananya tenang, dan yang paling gokil itu snorkeling bareng ikan sama penyu langsung di laut lepas. 
+                        Belum lagi sunset-nya bikin betah nggak mau pulang. 
+
+                        Nginep di pinggir pantai sambil denger suara ombak tuh healing parah sih. 
+                        Menurut gue ini salah satu hidden gem terbaik di Lampung yang wajib dicoba minimal sekali seumur hidup!”
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="#shop" class="about-btn">Begin Your Journey</a>
+
+    </div>
+
+</section>
+
+<section class="packages premium-packages" id="shop" >
+
+    <span class="section-label">Eksplorasi Destinasi Unggulan</span>
+
+    <h1 class="heading">Temukan Petualangan Lampung Yang Sempurna</h1>
+
+    <p class="section-desc">
+        Ragam opsi open trip dan private trip yang dirancang untuk keseruan menjelajahi pulau,
+        menyelami bawah laut, dan menciptakan kenangan tak terlupakan bersama Funtrip Lampung.
+    </p>
+
+    <div class="package-container">
+
+        <!-- 1 -->
+        <div class="package-card dark-card" data-aos="fade-up" data-aos-anchor-placement="top-bottom" >
+
+            <div class="package-image">
+                <img src="images/opentrippahawang.png" alt="Open Trip Pahawang">
+                <span class="badge">Paket Gabungan</span>
+            </div>
+
+            <div class="package-content">
+
+                <h3>Penjelajahan Pulau Pahawang</h3>
+
+                <span class="trip-style">
+                    Ekspedisi Sehari Penuh
+                </span>
+
+                <p>
+                    Petualangan sehari penuh di Pulau Pahawang.
+                    Nikmati snorkeling, island hopping,
+                    dan jelajah pantai pasir putih.
+                </p>
+
+                <div class="features">
+                    <span><i class="fas fa-clock"></i> 1 Hari</span>
+                    <span><i class="fas fa-water"></i> Snorkeling</span>
+                    <span><i class="fas fa-ship"></i> Boat Trip</span>
+                </div>
+
+                <div class="package-footer">
+
+                    <div>
+                        <small>Harga mulai dari</small>
+                        <h4>Rp 150.000</h4>
+                    </div>
+
+                    <a href="detail-pahawang.html" class="book-btn">
+                        Reservasi
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- 2 -->
+        <div class="package-card dark-card featured-card" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+
+            <div class="package-image">
+                <img src="images/opentripwayang.png" alt="Open Trip Pulau Wayang">
+                <span class="badge">Rekomendasi Utama</span>
+            </div>
+
+            <div class="package-content">
+
+                <h3>Menjelajah Pulau Wayang</h3>
+
+                <span class="trip-style">
+                    Pengalaman Gabungan Speedboat
+                </span>
+
+                <p>
+                    Bergabunglah dalam trip kecepatan tinggi menuju Pulau Wayang.
+                    Kunjungi formasi karst unik dan spot laut tersembunyi yang eksotis.
+                </p>
+
+                <div class="features">
+                    <span><i class="fas fa-clock"></i> 1 Hari</span>
+                    <span><i class="fas fa-ship"></i> Speed Boat</span>
+                    <span><i class="fas fa-camera"></i> Photo Trip</span>
+                </div>
+
+                <div class="package-footer">
+
+                    <div>
+                        <small>Harga mulai dari</small>
+                        <h4>Rp 600.000</h4>
+                    </div>
+
+                    <a href="detail-wayang.html" class="book-btn">Reservasi</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- 3 -->
+        <div class="package-card dark-card" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+
+            <div class="package-image">
+                <img src="images/privatetripwayang.png" alt="Private Trip Pulau Wayang">
+                <span class="badge private">Paket Eksklusif</span>
+            </div>
+
+            <div class="package-content">
+
+                <h3>Pulau Wayang Secara Pribadi</h3>
+
+                <span class="trip-style">
+                    Kenyamanan & Fleksibilitas Total
+                </span>
+
+                <p>
+                    Opsi trip pribadi yang sepenuhnya fleksibel.
+                    Sempurna untuk rombongan keluarga, pasangan,
+                    atau komunitas dengan jadwal custom.
+                </p>
+
+                <div class="features">
+                    <span><i class="fas fa-users"></i> Rombongan</span>
+                    <span><i class="fas fa-calendar"></i> Fleksibel</span>
+                    <span><i class="fas fa-map"></i> Private</span>
+                </div>
+
+                <div class="package-footer">
+
+                    <div>
+                        <small>Harga mulai dari</small>
+                        <h4>Rp 3.000.000</h4>
+                    </div>
+
+                    <a href="detail-private-wayang.html" class="book-btn">Reservasi</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- 4 -->
+        <div class="package-card dark-card" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+
+            <div class="package-image">
+                <img src="images/privatetrippahawang.png" alt="Private Trip Pahawang">
+                <span class="badge private">Private Trip</span>
+            </div>
+
+            <div class="package-content">
+
+                <h3>Private Trip Pahawang</h3>
+
+                <span class="trip-style">
+                    Liburan Premium Lebih Santai
+                </span>
+
+                <p>
+                    Paket private untuk keluarga, pasangan,
+                    dan komunitas yang ingin menikmati Pahawang
+                    dengan suasana lebih nyaman dan eksklusif.
+                </p>
+
+                <div class="features">
+                    <span><i class="fas fa-users"></i> Private</span>
+                    <span><i class="fas fa-water"></i> Snorkeling</span>
+                    <span><i class="fas fa-camera"></i> Dokumentasi</span>
+                </div>
+
+                <div class="package-footer">
+
+                    <div>
+                        <small>Harga mulai dari</small>
+                        <h4>Rp 2.000.000</h4>
+                    </div>
+
+                    <a href="detail-private-pahawang.html" class="book-btn">Reservasi</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- 5 -->
+        <div class="package-card dark-card" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+
+            <div class="package-image">
+                <img src="images/sebesikrakatau.png" alt="Sebesi Krakatau">
+                <span class="badge">2H1M</span>
+            </div>
+
+            <div class="package-content">
+
+                <h3>Trip Sebesi Krakatau</h3>
+
+                <span class="trip-style">
+                    Jelajah Laut & Gunung Vulkanik
+                </span>
+
+                <p>
+                    Nikmati pengalaman eksplorasi Pulau Sebesi,
+                    snorkeling, camping, hingga melihat kawasan
+                    legendaris Gunung Krakatau.
+                </p>
+
+                <div class="features">
+                    <span><i class="fas fa-mountain"></i> Krakatau</span>
+                    <span><i class="fas fa-water"></i> Snorkeling</span>
+                    <span><i class="fas fa-campground"></i> Camping</span>
+                </div>
+
+                <div class="package-footer">
+
+                    <div>
+                        <small>Harga mulai dari</small>
+                        <h4>Rp 700.000</h4>
+                    </div>
+
+                    <a href="detail-sebesi.html" class="book-btn">Reservasi</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- 6 -->
+        <div class="package-card dark-card" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+            <div class="package-image">
+                <img src="images/waykambask.png" alt="Way Kambas">
+                    <span class="badge">Wisata Alam</span>
+                    </div>
+
+            <div class="package-content">
+            <h3>Trip Way Kambas</h3>
+
+                <span class="trip-style">
+                    Wisata Alam & Edukasi
+                </span>
+
+            <p>
+                Jelajahi Taman Nasional Way Kambas untuk pengalaman wisata alam,
+                edukasi satwa, dan trip keluarga yang cocok dipadukan dengan destinasi Lampung lainnya.
+            </p>
+
+                <div class="features">
+                    <span><i class="fas fa-tree"></i> Nature</span>
+                    <span><i class="fas fa-users"></i> Family Trip</span>
+                    <span><i class="fas fa-camera"></i> Foto Trip</span>
+                </div>
+
+                <div class="package-footer">
+                    <div>
+                        <small>Harga mulai dari</small>
+                        <h4>Rp 1.700.000</h4>
+                </div>
+
+                <a href="detail-waykambas.html" class="book-btn">Reservasi</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </div>
+
+</section>
+
+<!--
+  ================================================================
+  WATERSPORT SECTION — Coverflow Carousel (FIXED)
+  Link CSS : <link rel="stylesheet" href="watersport-fix.css">
+  Taruh section ini di HTML utama, gantikan section watersport lama
+  ================================================================
+-->
+
+<section class="wsf-section" id="watersport">
+
+  <div class="wsf-orb wsf-orb-1"></div>
+  <div class="wsf-orb wsf-orb-2"></div>
+  <div class="wsf-orb wsf-orb-3"></div>
+
+  <!-- Header -->
+  <div class="wsf-header">
+    <span class="wsf-label">Aktivitas Watersport</span>
+    <h2 class="wsf-heading">Serunya Bermain di <em>Laut Lampung</em></h2>
+    <p class="wsf-desc">
+      Lengkapi perjalananmu dengan pilihan aktivitas laut seru seperti kano transparan,
+      sea walker, jetski, banana boat, hingga paddle board.
+    </p>
+  </div>
+
+  <!-- Stage -->
+  <div class="wsf-stage" id="wsfStage">
+    <div class="wsf-track" id="wsfTrack">
+
+      <div class="wsf-card" data-index="0">
+        <div class="wsf-img-wrap">
+          <img src="images/kanolagi.jpg" alt="Kano Transparan" loading="lazy">
+          <span class="wsf-badge wsf-badge-fav">⭐ Favorit</span>
+          <span class="wsf-price-chip">Rp 150.000</span>
+        </div>
+        <div class="wsf-body">
+          <h3 class="wsf-name">Kano Transparan</h3>
+          <p class="wsf-text">Aktivitas santai dengan view laut jernih, cocok untuk foto estetik dan video cinematic.</p>
+          <div class="wsf-tags">
+            <span class="wsf-tag"><i class="fas fa-clock"></i> 10 Menit</span>
+            <span class="wsf-tag"><i class="fas fa-camera"></i> Photo Spot</span>
+          </div>
+          <div class="wsf-divider"></div>
+          <div class="wsf-footer">
+            <div class="wsf-price"><small>Mulai dari</small><strong>Rp 150.000</strong></div>
+            <a href="https://wa.me/6282281354343" target="_blank" class="wsf-btn"><i class="fab fa-whatsapp"></i> Reservasi</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wsf-card" data-index="1">
+        <div class="wsf-img-wrap">
+          <img src="images/seawalker.jpg" alt="Sea Walker" loading="lazy">
+          <span class="wsf-badge wsf-badge-under">🌊 Underwater</span>
+          <span class="wsf-price-chip">Rp 150.000</span>
+        </div>
+        <div class="wsf-body">
+          <h3 class="wsf-name">Sea Walker</h3>
+          <p class="wsf-text">Rasakan pengalaman berjalan di bawah laut dan melihat keindahan biota laut secara langsung.</p>
+          <div class="wsf-tags">
+            <span class="wsf-tag"><i class="fas fa-water"></i> Underwater</span>
+            <span class="wsf-tag"><i class="fas fa-clock"></i> 15 Menit</span>
+          </div>
+          <div class="wsf-divider"></div>
+          <div class="wsf-footer">
+            <div class="wsf-price"><small>Mulai dari</small><strong>Rp 150.000</strong></div>
+            <a href="https://wa.me/6282281354343" target="_blank" class="wsf-btn"><i class="fab fa-whatsapp"></i> Reservasi</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wsf-card" data-index="2">
+        <div class="wsf-img-wrap">
+          <img src="images/jetski.jpg" alt="Jetski" loading="lazy">
+          <span class="wsf-badge wsf-badge-prem">🔥 Premium</span>
+          <span class="wsf-price-chip">Rp 1.000.000</span>
+        </div>
+        <div class="wsf-body">
+          <h3 class="wsf-name">Jetski</h3>
+          <p class="wsf-text">Aktivitas laut penuh adrenalin untuk kamu yang ingin menikmati sensasi cepat di atas air.</p>
+          <div class="wsf-tags">
+            <span class="wsf-tag"><i class="fas fa-bolt"></i> Extreme</span>
+            <span class="wsf-tag"><i class="fas fa-clock"></i> 15 Menit</span>
+          </div>
+          <div class="wsf-divider"></div>
+          <div class="wsf-footer">
+            <div class="wsf-price"><small>Mulai dari</small><strong>Rp 1.000.000</strong></div>
+            <a href="https://wa.me/6282281354343" target="_blank" class="wsf-btn"><i class="fab fa-whatsapp"></i> Reservasi</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wsf-card" data-index="3">
+        <div class="wsf-img-wrap">
+          <img src="images/banana.jpg" alt="Banana Boat" loading="lazy">
+          <span class="wsf-badge wsf-badge-group">👥 Group Fun</span>
+          <span class="wsf-price-chip">Rp 35.000</span>
+        </div>
+        <div class="wsf-body">
+          <h3 class="wsf-name">Banana Boat</h3>
+          <p class="wsf-text">Permainan air seru untuk rombongan, cocok untuk keluarga, teman, dan komunitas.</p>
+          <div class="wsf-tags">
+            <span class="wsf-tag"><i class="fas fa-users"></i> Group</span>
+            <span class="wsf-tag"><i class="fas fa-water"></i> Watersport</span>
+          </div>
+          <div class="wsf-divider"></div>
+          <div class="wsf-footer">
+            <div class="wsf-price"><small>Mulai dari</small><strong>Rp 35.000</strong></div>
+            <a href="https://wa.me/6282281354343" target="_blank" class="wsf-btn"><i class="fab fa-whatsapp"></i> Reservasi</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wsf-card" data-index="4">
+        <div class="wsf-img-wrap">
+          <img src="images/donat.jpeg" alt="Donat Boat" loading="lazy">
+          <span class="wsf-badge wsf-badge-fun">🎉 Fun Ride</span>
+          <span class="wsf-price-chip">Rp 35.000</span>
+        </div>
+        <div class="wsf-body">
+          <h3 class="wsf-name">Donat Boat</h3>
+          <p class="wsf-text">Naik ban donat di laut dengan tarikan boat, seru untuk aktivitas bareng teman.</p>
+          <div class="wsf-tags">
+            <span class="wsf-tag"><i class="fas fa-users"></i> Group</span>
+            <span class="wsf-tag"><i class="fas fa-smile"></i> Fun</span>
+          </div>
+          <div class="wsf-divider"></div>
+          <div class="wsf-footer">
+            <div class="wsf-price"><small>Mulai dari</small><strong>Rp 35.000</strong></div>
+            <a href="https://wa.me/6282281354343" target="_blank" class="wsf-btn"><i class="fab fa-whatsapp"></i> Reservasi</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wsf-card" data-index="5">
+        <div class="wsf-img-wrap">
+          <img src="images/paddleboard.webp" alt="Paddle Board" loading="lazy">
+          <span class="wsf-badge wsf-badge-calm">🌿 Relax</span>
+          <span class="wsf-price-chip">Rp 75.000</span>
+        </div>
+        <div class="wsf-body">
+          <h3 class="wsf-name">Paddle Board</h3>
+          <p class="wsf-text">Aktivitas santai di atas laut, cocok untuk menikmati suasana pulau dengan vibe healing.</p>
+          <div class="wsf-tags">
+            <span class="wsf-tag"><i class="fas fa-water"></i> Relax</span>
+            <span class="wsf-tag"><i class="fas fa-camera"></i> Foto</span>
+          </div>
+          <div class="wsf-divider"></div>
+          <div class="wsf-footer">
+            <div class="wsf-price"><small>Mulai dari</small><strong>Rp 75.000</strong></div>
+            <a href="https://wa.me/6282281354343" target="_blank" class="wsf-btn"><i class="fab fa-whatsapp"></i> Reservasi</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <div class="wsf-controls">
+    <button class="wsf-nav" id="wsfPrev" aria-label="Sebelumnya">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <div class="wsf-dots" id="wsfDots"></div>
+    <button class="wsf-nav" id="wsfNext" aria-label="Berikutnya">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <p class="wsf-swipe-hint">← Geser untuk melihat lebih →</p>
+
+  <script>
+  (function () {
+    const CARD_W  = 360;
+    const GAP     = 40;
+    const AUTO_MS = 3000; // jeda auto-loop (ms)
+
+    const cards   = Array.from(document.querySelectorAll('.wsf-card'));
+    const dotsEl  = document.getElementById('wsfDots');
+    const btnPrev = document.getElementById('wsfPrev');
+    const btnNext = document.getElementById('wsfNext');
+    const stage   = document.getElementById('wsfStage');
+    const total   = cards.length;
+    let current   = 0;
+    let timer     = null;
+    let startX    = 0;
+    let dragging  = false;
+
+    /* posisi tiap kartu relatif ke aktif (diff = i - current) */
+    function getState(diff) {
+      /* wrap diff agar selalu ambil jalur terdekat dalam lingkaran */
+      let d = diff % total;
+      if (d >  total / 2) d -= total;
+      if (d < -total / 2) d += total;
+
+      if (d ===  0) return { tx: 0,                       sc: 1,    ry:  0,   op: 1,    z: 10 };
+      if (d ===  1) return { tx:  CARD_W * 0.75 + GAP,   sc: 0.82, ry: -28,  op: 0.65, z: 5  };
+      if (d === -1) return { tx: -(CARD_W * 0.75 + GAP),  sc: 0.82, ry:  28,  op: 0.65, z: 5  };
+      if (d ===  2) return { tx:  CARD_W * 1.35 + GAP*2, sc: 0.65, ry: -42,  op: 0.28, z: 2  };
+      if (d === -2) return { tx: -(CARD_W * 1.35 + GAP*2),sc: 0.65, ry:  42,  op: 0.28, z: 2  };
+      /* lebih jauh → sembunyikan */
+      return null;
+    }
+
+    function render(idx) {
+      cards.forEach((card, i) => {
+        const diff = i - idx;
+        const s = getState(diff);
+
+        if (s) {
+          card.style.transform     = `translateX(${s.tx}px) scale(${s.sc}) rotateY(${s.ry}deg)`;
+          card.style.opacity       = s.op;
+          card.style.zIndex        = s.z;
+          card.style.pointerEvents = 'auto';
+          card.style.visibility    = 'visible';
+        } else {
+          /* hide cards that are too far */
+          const dir = diff > 0 ? 1 : -1;
+          card.style.transform     = `translateX(${dir * 900}px) scale(0.5)`;
+          card.style.opacity       = 0;
+          card.style.zIndex        = 0;
+          card.style.pointerEvents = 'none';
+          card.style.visibility    = 'hidden';
+        }
+
+        card.classList.toggle('wsf-is-active', diff === 0);
+      });
+
+      /* dots */
+      dotsEl.querySelectorAll('.wsf-dot').forEach((d, i) => {
+        d.classList.toggle('wsf-dot-active', i === idx);
+      });
+    }
+
+    function goTo(idx) {
+      /* wrap around — infinite loop */
+      current = ((idx % total) + total) % total;
+      render(current);
+    }
+
+    function next() { goTo(current + 1); }
+    function prev() { goTo(current - 1); }
+
+    /* auto-loop */
+    function startAuto() {
+      clearInterval(timer);
+      timer = setInterval(next, AUTO_MS);
+    }
+
+    function resetAuto() {
+      startAuto(); /* reset timer setelah interaksi manual */
+    }
+
+    /* build dots */
+    cards.forEach((_, i) => {
+      const d = document.createElement('button');
+      d.className = 'wsf-dot';
+      d.setAttribute('aria-label', 'Slide ' + (i + 1));
+      d.addEventListener('click', () => { goTo(i); resetAuto(); });
+      dotsEl.appendChild(d);
+    });
+
+    /* nav buttons */
+    btnPrev.addEventListener('click', () => { prev(); resetAuto(); });
+    btnNext.addEventListener('click', () => { next(); resetAuto(); });
+
+    /* klik kartu non-aktif */
+    cards.forEach((card, i) => {
+      card.addEventListener('click', () => {
+        if (i !== current) { goTo(i); resetAuto(); }
+      });
+    });
+
+    /* pause saat hover stage */
+    stage.addEventListener('mouseenter', () => clearInterval(timer));
+    stage.addEventListener('mouseleave', startAuto);
+
+    /* touch swipe */
+    stage.addEventListener('touchstart', e => {
+      startX = e.touches[0].clientX;
+      dragging = true;
+      clearInterval(timer);
+    }, { passive: true });
+
+    stage.addEventListener('touchend', e => {
+      if (!dragging) return;
+      const d = startX - e.changedTouches[0].clientX;
+      if (Math.abs(d) > 50) d > 0 ? next() : prev();
+      dragging = false;
+      startAuto();
+    }, { passive: true });
+
+    /* mouse drag */
+    stage.addEventListener('mousedown', e => {
+      startX = e.clientX;
+      dragging = true;
+      clearInterval(timer);
+    });
+    window.addEventListener('mouseup', e => {
+      if (!dragging) return;
+      const d = startX - e.clientX;
+      if (Math.abs(d) > 60) d > 0 ? next() : prev();
+      dragging = false;
+      startAuto();
+    });
+
+    /* keyboard */
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft')  { prev(); resetAuto(); }
+      if (e.key === 'ArrowRight') { next(); resetAuto(); }
+    });
+
+    /* init */
+    goTo(0);
+    startAuto();
+  })();
+  </script>
+
+</section>
+
+
+<section class="villa-dark" id="villa">
+ 
+    <!-- Header -->
+    <div class="villa-dark-header">
+        <p class="section-label">Penginapan</p>
+        <h1>Villa &amp; <span>Penginapan</span> Pilihan</h1>
+    </div>
+ 
+    <!-- Carousel Wrapper -->
+    <div class="villa-carousel-wrapper">
+ 
+        <!-- Prev Arrow -->
+        <button class="villa-nav villa-nav-prev" aria-label="Sebelumnya">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+ 
+        <!-- Track -->
+        <div class="villa-carousel-overflow" style="overflow: hidden;">
+            <div class="villa-carousel-track">
+ 
+                <!-- SLIDE 1: Andreas Resort -->
+                <div class="villa-slide">
+                    <div class="villa-slide-image">
+                        <div class="villa-img-orbit">
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="villa-img-circle">
+                                <img src="images/paha.jpeg" alt="Andreas Resort">
+                            </div>
+                            <div class="villa-img-badge premium-badge">
+                                <i class="fa-solid fa-gem"></i> Premium
+                            </div>
+                        </div>
+                    </div>
+                    <div class="villa-slide-content">
+                        <span class="service-tag">Pulau Pahawang</span>
+                        <h2>Andreas Resort</h2>
+                        <p>
+                            Resort populer di Pulau Pahawang dengan konsep villa di atas laut dan panorama
+                            laut terbuka yang memukau. Nikmati ketenangan di atas air biru jernih sambil
+                            menyaksikan matahari terbit di ufuk timur Selat Sunda.
+                        </p>
+                        <div class="villa-tags">
+                            <span class="villa-tag"><i class="fa-solid fa-water"></i> Ocean View</span>
+                            <span class="villa-tag"><i class="fa-solid fa-wifi"></i> WiFi</span>
+                            <span class="villa-tag"><i class="fa-solid fa-utensils"></i> Breakfast</span>
+                        </div>
+                        <div class="villa-slide-footer">
+                            <div class="villa-price-block">
+                                <small>Mulai dari</small>
+                                <strong>Rp 1.200.000</strong>
+                            </div>
+                            <a href="https://wa.me/628118888513" target="_blank" class="villa-reservasi-btn">
+                                <span>Reservasi</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+ 
+                <!-- SLIDE 2: Teras Pahawang -->
+                <div class="villa-slide">
+                    <div class="villa-slide-image">
+                        <div class="villa-img-orbit">
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="villa-img-circle">
+                                <img src="images/teraspahawang.jpg" alt="Teras Pahawang">
+                            </div>
+                            <div class="villa-img-badge">
+                                <i class="fa-solid fa-fire"></i> Best Seller
+                            </div>
+                        </div>
+                    </div>
+                    <div class="villa-slide-content">
+                        <span class="service-tag">Pulau Pahawang</span>
+                        <h2>Teras Pahawang</h2>
+                        <p>
+                            Cottage tepi pantai dengan sunset terbaik di Pulau Pahawang, sangat cocok
+                            untuk keluarga maupun pasangan yang mencari keromantisan. Lokasi strategis
+                            dengan akses langsung ke spot snorkeling terbaik di kawasan ini.
+                        </p>
+                        <div class="villa-tags">
+                            <span class="villa-tag"><i class="fa-solid fa-sun"></i> Sunset View</span>
+                            <span class="villa-tag"><i class="fa-solid fa-camera"></i> Spot Foto</span>
+                            <span class="villa-tag"><i class="fa-solid fa-water"></i> Snorkeling</span>
+                        </div>
+                        <div class="villa-slide-footer">
+                            <div class="villa-price-block">
+                                <small>Mulai dari</small>
+                                <strong>Rp 850.000</strong>
+                            </div>
+                            <a href="https://wa.me/6281995731245" target="_blank" class="villa-reservasi-btn">
+                                <span>Reservasi</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+ 
+                <!-- SLIDE 3: Villa Mangrove -->
+                <div class="villa-slide">
+                    <div class="villa-slide-image">
+                        <div class="villa-img-orbit">
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="villa-img-circle">
+                                <img src="images/123.jpg" alt="Villa Mangrove">
+                            </div>
+                            <div class="villa-img-badge premium-badge">
+                                <i class="fa-solid fa-waves"></i> Ocean Front
+                            </div>
+                        </div>
+                    </div>
+                    <div class="villa-slide-content">
+                        <span class="service-tag">Pulau Pahawang</span>
+                        <h2>Villa Mangrove</h2>
+                        <p>
+                            Villa privat eksklusif dikelilingi pepohonan mangrove rimbun dengan suasana
+                            yang tenang dan damai. Pilihan sempurna untuk honeymoon atau liburan eksklusif
+                            bersama orang-orang terkasih, jauh dari keramaian dunia.
+                        </p>
+                        <div class="villa-tags">
+                            <span class="villa-tag"><i class="fa-solid fa-heart"></i> Honeymoon</span>
+                            <span class="villa-tag"><i class="fa-solid fa-bed"></i> Premium Room</span>
+                            <span class="villa-tag"><i class="fa-solid fa-water"></i> Ocean View</span>
+                        </div>
+                        <div class="villa-slide-footer">
+                            <div class="villa-price-block">
+                                <small>Mulai dari</small>
+                                <strong>Rp 1.500.000</strong>
+                            </div>
+                            <a href="https://wa.me/6281286158696" target="_blank" class="villa-reservasi-btn">
+                                <span>Reservasi</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+ 
+                <!-- SLIDE 4: Homestay Sebesi -->
+                <div class="villa-slide">
+                    <div class="villa-slide-image">
+                        <div class="villa-img-orbit">
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="villa-img-circle">
+                                <img src="images/sebes.jpg" alt="Homestay Sebesi">
+                            </div>
+                            <div class="villa-img-badge">
+                                <i class="fa-solid fa-volcano"></i> Krakatau Trip
+                            </div>
+                        </div>
+                    </div>
+                    <div class="villa-slide-content">
+                        <span class="service-tag">Pulau Sebesi · Krakatau</span>
+                        <h2>Homestay Sebesi</h2>
+                        <p>
+                            Penginapan favorit para peserta Trip Sebesi–Krakatau dengan suasana khas
+                            pulau terpencil yang tenang dan autentik. Bangun pagi dengan pemandangan
+                            langsung ke Gunung Anak Krakatau yang megah di cakrawala barat.
+                        </p>
+                        <div class="villa-tags">
+                            <span class="villa-tag"><i class="fa-solid fa-users"></i> Family</span>
+                            <span class="villa-tag"><i class="fa-solid fa-house"></i> Homestay</span>
+                            <span class="villa-tag"><i class="fa-solid fa-mountain"></i> Krakatau</span>
+                        </div>
+                        <div class="villa-slide-footer">
+                            <div class="villa-price-block">
+                                <small>Mulai dari</small>
+                                <strong>Rp 350.000</strong>
+                            </div>
+                            <a href="https://wa.me/6282281354343" target="_blank" class="villa-reservasi-btn">
+                                <span>Reservasi</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+ 
+                <!-- SLIDE 5: Grand Elty Krakatoa -->
+                <div class="villa-slide">
+                    <div class="villa-slide-image">
+                        <div class="villa-img-orbit">
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="villa-img-circle">
+                                <img src="images/grand.jpg" alt="Grand Elty Krakatoa">
+                            </div>
+                            <div class="villa-img-badge premium-badge">
+                                <i class="fa-solid fa-umbrella-beach"></i> Resort Premium
+                            </div>
+                        </div>
+                    </div>
+                    <div class="villa-slide-content">
+                        <span class="service-tag">Kalianda · Lampung</span>
+                        <h2>Grand Elty Krakatoa</h2>
+                        <p>
+                            Resort mewah bergengsi di Kalianda dengan fasilitas bintang lima: pantai
+                            pribadi berpasir putih, kolam renang infinity, restoran fine-dining, dan
+                            pemandangan langsung ke Gunung Anak Krakatau yang tak tertandingi.
+                        </p>
+                        <div class="villa-tags">
+                            <span class="villa-tag"><i class="fa-solid fa-person-swimming"></i> Pool</span>
+                            <span class="villa-tag"><i class="fa-solid fa-umbrella-beach"></i> Beach</span>
+                            <span class="villa-tag"><i class="fa-solid fa-utensils"></i> Restaurant</span>
+                        </div>
+                        <div class="villa-slide-footer">
+                            <div class="villa-price-block">
+                                <small>Mulai dari</small>
+                                <strong>Rp 1.800.000</strong>
+                            </div>
+                            <a href="https://wa.me/628117911900" target="_blank" class="villa-reservasi-btn">
+                                <span>Reservasi</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+ 
+                <!-- SLIDE 6: Pahawang Indonesia -->
+                <div class="villa-slide">
+                    <div class="villa-slide-image">
+                        <div class="villa-img-orbit">
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="orbit-ring"></div>
+                            <div class="villa-img-circle">
+                                <img src="images/pahawangindo.jpeg" alt="Pahawang Indonesia">
+                            </div>
+                            <div class="villa-img-badge">
+                                <i class="fa-solid fa-people-group"></i> Family Choice
+                            </div>
+                        </div>
+                    </div>
+                    <div class="villa-slide-content">
+                        <span class="service-tag">Pulau Pahawang</span>
+                        <h2>Pahawang Indonesia</h2>
+                        <p>
+                            Homestay ramah keluarga dengan suasana khas Pulau Pahawang yang hangat dan
+                            bersahaja. Ideal untuk rombongan keluarga besar, grup wisata, maupun peserta
+                            open trip yang ingin menikmati keindahan alam Pahawang dengan budget terjangkau.
+                        </p>
+                        <div class="villa-tags">
+                            <span class="villa-tag"><i class="fa-solid fa-users"></i> Group Stay</span>
+                            <span class="villa-tag"><i class="fa-solid fa-house"></i> Homestay</span>
+                            <span class="villa-tag"><i class="fa-solid fa-water"></i> Near Beach</span>
+                        </div>
+                        <div class="villa-slide-footer">
+                            <div class="villa-price-block">
+                                <small>Mulai dari</small>
+                                <strong>Rp 400.000</strong>
+                            </div>
+                            <a href="https://wa.me/6282177523035" target="_blank" class="villa-reservasi-btn">
+                                <span>Reservasi</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+ 
+            </div><!-- /.villa-carousel-track -->
+        </div><!-- /.villa-carousel-overflow -->
+ 
+        <!-- Next Arrow -->
+        <button class="villa-nav villa-nav-next" aria-label="Selanjutnya">
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+ 
+    </div><!-- /.villa-carousel-wrapper -->
+ 
+    <!-- Dots -->
+    <div class="villa-dots">
+        <button class="villa-dot" aria-label="Slide 1"></button>
+        <button class="villa-dot" aria-label="Slide 2"></button>
+        <button class="villa-dot" aria-label="Slide 3"></button>
+        <button class="villa-dot" aria-label="Slide 4"></button>
+        <button class="villa-dot" aria-label="Slide 5"></button>
+        <button class="villa-dot" aria-label="Slide 6"></button>
+    </div>
+ 
+</section>
+
+
+<section class="ai-command" id="ai-command">
+
+  <div class="ai-container">
+
+  <div class="ai-header">
+    <span>AI SMART TOURISM</span>
+    <h1>Funtrip Smart AI</h1>
+    <p>
+      Sistem pintar untuk membaca kondisi perjalanan, cuaca, sunset, keramaian,
+      dan inspirasi caption sebelum kamu berangkat.
+    </p>
+  </div>
+
+  <div class="ai-dashboard">
+
+    <div class="ai-panel sunset-panel">
+      <div class="panel-top">
+        <span>🌅 SUNSET TIMER</span>
+        <small>LIVE</small>
+      </div>
+
+      <h3>Countdown To Sunset</h3>
+      <div class="hud-number" id="sunsetCountdown">00 : 00 : 00</div>
+      <p>Golden hour terbaik untuk foto dan healing sore ini.</p>
+    </div>
+
+    <div class="ai-panel weather-panel">
+      <div class="panel-top">
+        <span>🌊 SEA CONDITION</span>
+        <small>STABLE</small>
+      </div>
+
+      <h3>Live Weather + Sea</h3>
+
+      <div class="weather-hud">
+        <div><strong>29°C</strong><span>Cuaca</span></div>
+        <div><strong>Low</strong><span>Ombak</span></div>
+        <div><strong>9/10</strong><span>Visibility</span></div>
+        <div><strong>Good</strong><span>Snorkeling</span></div>
+      </div>
+    </div>
+
+    <div class="ai-panel worth-panel">
+      <div class="panel-top">
+        <span>🤖 AI PREDICTION</span>
+        <small>ANALYZING</small>
+      </div>
+
+      <h3>Worth It Hari Ini?</h3>
+
+      <div class="worth-status" id="worthStatus">
+        🔥 Sangat Worth It
+      </div>
+
+      <p id="worthText">
+        Cuaca stabil, ombak tenang, dan pengunjung lebih sedikit dari biasanya.
+        Hari ini cocok untuk snorkeling, island hopping, dan foto sunset.
+      </p>
+
+      <div class="confidence">
+        <span>AI Confidence</span>
+        <div><b></b></div>
+        <strong>92%</strong>
+      </div>
+    </div>
+
+    <div class="ai-panel crowd-panel">
+      <div class="panel-top">
+        <span>👀 CROWD MONITOR</span>
+        <small>REALTIME</small>
+      </div>
+
+      <h3>Pantai Lagi Sepi Nih</h3>
+      <p>
+        Sekarang pengunjung lebih sedikit dari biasanya. Waktu terbaik datang
+        sebelum sore untuk suasana lebih nyaman.
+      </p>
+
+      <div class="radar">
+        <span></span>
+      </div>
+    </div>
+
+    <div class="ai-panel counter-panel">
+      <div class="panel-top">
+        <span>📊 VISITOR ANALYTICS</span>
+        <small>THIS YEAR</small>
+      </div>
+
+      <h3>Funtrip Dalam Angka</h3>
+
+      <div class="counter-hud">
+        <div>
+          <h2 class="counter" data-target="3421">0</h2>
+          <p>Traveler</p>
+        </div>
+
+        <div>
+          <h2 class="counter" data-target="1284">0</h2>
+          <p>Like & Review</p>
+        </div>
+
+        <div>
+          <h2 class="counter" data-target="25">0</h2>
+          <p>Destinasi</p>
+        </div>
+
+        <div>
+          <h2 class="counter" data-target="4.9">0</h2>
+          <p>Rating</p>
+        </div>
+      </div>
+    </div>
+
+        <div class="ai-panel caption-panel">
+        <div class="panel-top">
+            <span>✨ AI CAPTION ENGINE</span>
+            <small>CREATIVE</small>
+        </div>
+
+            <h3>AI Caption Generator</h3>
+            <p>Upload foto trip kamu, lalu dapatkan caption aesthetic otomatis.</p>
+
+        <label class="caption-upload">
+            <input type="file" id="captionUpload" accept="image/*">
+            <span>Upload Foto Trip</span>
+        </label>
+        
+
+        <div class="caption-output" id="captionResult">
+            “Senja selalu tahu cara memeluk lelah.”
+        </div>
+
+              
+
+
+            <div class="caption-actions">
+                <button onclick="generateCaption()">Generate</button>
+                <button onclick="copyCaption()">Copy</button>
+            </div>
+        </div>
+
+    
+    </div>
+  </div>
+
+</section>
+
+<section class="smart-map-section">
+
+  <div class="smart-map-header">
+    <span>SMART DESTINATION MAP</span>
+    <h1>Meeting Point & Lokasi Trip</h1>
+    <p>
+      Pantau titik kumpul, dermaga keberangkatan,
+      dan akses tercepat menuju destinasi wisata.
+    </p>
+  </div>
+
+  <div class="smart-map-box">
+
+    <iframe
+      src="https://www.google.com/maps?q=Dermaga%20Ketapang%20Lampung&output=embed"
+      loading="lazy">
+    </iframe>
+
+    <div class="smart-contact-bar">
+
+        <a href="https://www.instagram.com/funtrip_lampung?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="icon-btn">
+            <i class='bx bxl-instagram'></i>
+        </a>
+
+        <a href="https://wa.me/6282281354343" target="_blank" class="icon-btn">
+            <i class='bx bxl-whatsapp'></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@funtrip_lampung04?is_from_webapp=1&sender_device=pc" target="_blank" class="icon-btn">
+            <i class='bx bxl-tiktok'></i>
+        </a>
+
+    </div> 
+
+</div>
+
+   <div class="live-promo-center">
+
+    <div class="promo-marquee">
+        <div class="promo-track">
+
+            <span>🌊 Ombak sedang bagus untuk snorkeling di Pahawang hari ini</span>
+            <span>📸 128 traveler upload foto minggu ini di Funtrip Lampung</span>
+            <span>☀️ Sunset terbaik dimulai pukul 17:48 WIB di Pulau Kelagian</span>
+            <span>🔥 Open trip Pahawang weekend ini hampir penuh</span>
+            <span>🐠 Visibility bawah laut mencapai 8 meter dan sangat jernih</span>
+            <span>🚤 Private trip tersedia setiap hari dengan free dokumentasi drone</span>
+
+            <!-- DUPLIKAT -->
+            <span>🌊 Ombak sedang bagus untuk snorkeling di Pahawang hari ini</span>
+            <span>📸 128 traveler upload foto minggu ini di Funtrip Lampung</span>
+            <span>☀️ Sunset terbaik dimulai pukul 17:48 WIB di Pulau Kelagian</span>
+            <span>🔥 Open trip Pahawang weekend ini hampir penuh</span>
+            <span>🐠 Visibility bawah laut mencapai 8 meter dan sangat jernih</span>
+            <span>🚤 Private trip tersedia setiap hari dengan free dokumentasi drone</span>
+
+        </div>
+    </div>
+
+    <div class="partner-marquee">
+        <div class="partner-track">
+
+            <span>✦ OPEN TRIP LAMPUNG</span>
+            <span>✦ PRIVATE TRIP EXCLUSIVE</span>
+            <span>✦ SNORKELING EXPERIENCE</span>
+            <span>✦ ISLAND HOPPING</span>
+            <span>✦ FUNTRIP EXPERIENCE</span>
+            <span>✦ TOUR GUIDE PROFESSIONAL</span>
+
+            <!-- DUPLIKAT -->
+            <span>✦ OPEN TRIP LAMPUNG</span>
+            <span>✦ PRIVATE TRIP EXCLUSIVE</span>
+            <span>✦ SNORKELING EXPERIENCE</span>
+            <span>✦ ISLAND HOPPING</span>
+            <span>✦ FUNTRIP EXPERIENCE</span>
+            <span>✦ TOUR GUIDE PROFESSIONAL</span>
+
+        </div>
+    </div>
+
+    <div class="review-marquee">
+        <div class="review-track">
+
+            <span>“Trip terbaik selama di Lampung 😍”</span>
+            <span>“Guide ramah dan dokumentasinya bagus banget!”</span>
+            <span>“Air laut bening banget, worth it!”</span>
+            <span>“Funtrip bikin liburan jadi gampang dan nyaman.”</span>
+            <span>“Paket private trip sangat recommended buat keluarga.”</span>
+
+            <!-- DUPLIKAT -->
+            <span>“Trip terbaik selama di Lampung 😍”</span>
+            <span>“Guide ramah dan dokumentasinya bagus banget!”</span>
+            <span>“Air laut bening banget, worth it!”</span>
+            <span>“Funtrip bikin liburan jadi gampang dan nyaman.”</span>
+            <span>“Paket private trip sangat recommended buat keluarga.”</span>
+
+        </div>
+    </div>
+
+</div>
+
+  
+
+</section>
+
+<div class="video-popup" id="videoPopup">
+
+    <span class="close-video" onclick="closeVideo()">&times;</span>
+
+    <video id="popupVideo" controls autoplay>
+        <source src="" type="video/mp4">
+    </video>
+
+</div>
+
+<script>
+const navbar = document.querySelector(".header .navbar");
+const header = document.querySelector(".header");
+const menuBtn = document.querySelector("#menu-btn");
+const navClose = document.querySelector("#nav-close");
+
+if (menuBtn && navbar) {
+    menuBtn.onclick = () => {
+        navbar.classList.add("active");
+    };
+}
+
+if (navClose && navbar) {
+    navClose.onclick = () => {
+        navbar.classList.remove("active");
+    };
+}
+
+function updateHeader() {
+    if (!header) return;
+
+    if (window.scrollY > 0) {
+        header.classList.add("active");
+    } else {
+        header.classList.remove("active");
+    }
+}
+
+window.addEventListener("scroll", updateHeader);
+window.addEventListener("load", updateHeader);
+
+/* HERO SLIDER GAMBAR + TEKS */
+
+const heroImg = document.getElementById("hero-img");
+const heroTitle = document.querySelector(".hero-title");
+const heroSubtitle = document.querySelector(".hero-subtitle");
+const heroDesc = document.querySelector(".hero-desc");
+
+const slides = [
+    {
+        image: "images/1.jpg",
+        title: `
+            <span>Mahakarya</span>
+            <span>Pulau Lampung</span>
+        `,
+        subtitle: "MENYAJIKAN KEINDAHAN ALAM",
+        desc: "Dari keajaiban karang Pulau Wayang hingga hutan hujan kuno Way Kambas, temukan kemewahan sejati dalam petualangan tak terlupakan bersama Funtrip Lampung."
+    },
+    {
+        image: "images/2.jpg",
+        title: `
+            <span>Explore</span>
+            <span>Surga Lampung</span>
+        `,
+        subtitle: "SNORKELING • ISLAND HOPPING • HEALING",
+        desc: "Nikmati pengalaman wisata laut terbaik bersama Funtrip Lampung dengan dokumentasi premium."
+    },
+    {
+        image: "images/3.jpg",
+        title: `
+            <span>Kekayaan</span>
+            <span>Alam Lampung</span>
+        `,
+        subtitle: "OPEN TRIP • PRIVATE TRIP • GATHERING",
+        desc: "Ciptakan momen seru bersama pasangan, keluarga, sahabat, maupun komunitasmu."
+    }
+];
+
+let currentSlide = 0;
+
+function changeHeroSlide() {
+    if (!heroImg || !heroTitle || !heroSubtitle || !heroDesc) return;
+
+    heroImg.style.opacity = 0;
+    heroTitle.style.opacity = 0;
+    heroSubtitle.style.opacity = 0;
+    heroDesc.style.opacity = 0;
+
+    setTimeout(() => {
+        currentSlide++;
+
+        if (currentSlide >= slides.length) {
+            currentSlide = 0;
+        }
+
+        heroImg.src = slides[currentSlide].image;
+        heroTitle.innerHTML = slides[currentSlide].title;
+        heroSubtitle.innerHTML = slides[currentSlide].subtitle;
+        heroDesc.innerHTML = slides[currentSlide].desc;
+
+        heroImg.style.opacity = 1;
+        heroTitle.style.opacity = 1;
+        heroSubtitle.style.opacity = 1;
+        heroDesc.style.opacity = 1;
+    }, 600);
+}
+
+setInterval(changeHeroSlide, 5000);
+
+function searchTrip() {
+    const searchInput = document.getElementById("tripSearch");
+
+    if (!searchInput) return;
+
+    const keyword = searchInput.value.toLowerCase();
+
+    if (keyword.trim() === "") {
+        alert("Masukkan kata kunci pencarian dulu.");
+        return;
+    }
+
+    window.location.href = "#shop";
+    console.log("User mencari:", keyword);
+}
+
+function openVideo(videoSrc) {
+    const popup = document.getElementById("videoPopup");
+    const video = document.getElementById("popupVideo");
+
+    if (!popup || !video) return;
+
+    popup.classList.add("active");
+    video.src = videoSrc;
+    video.load();
+    video.play();
+}
+
+function closeVideo() {
+    const popup = document.getElementById("videoPopup");
+    const video = document.getElementById("popupVideo");
+
+    if (!popup || !video) return;
+
+    video.pause();
+    video.currentTime = 0;
+    video.src = "";
+    popup.classList.remove("active");
+}
+</script>
+
+<script>
+document.addEventListener("mousemove", function(e) {
+
+    const star = document.createElement("div");
+    star.className = "cursor-star";
+
+    document.body.appendChild(star);
+
+    star.style.left = e.pageX + "px";
+    star.style.top = e.pageY + "px";
+
+    setTimeout(() => {
+        star.remove();
+    }, 800);
+
+});
+</script>
+
+
+
+<div class="citra-welcome" id="citraWelcome">
+
+    <button class="citra-close" id="citraClose">×</button>
+
+    <div class="citra-welcome-content">
+
+        <h1>
+            Jelajahi Funtrip <br>
+            bersama <span>Citra</span>
+        </h1>
+
+        <p>
+            Selamat datang di Funtrip Lampung, 
+            nikmati perjalanan terbaik dengan pengalaman
+            wisata premium dan berkesan.
+        </p>
+
+        <a href="https://wa.me/6282281354343?text=Halo%20Citra,%20saya%20ingin%20konsultasi%20trip" target="_blank">
+            Ngobrol dengan Citra ✨
+        </a>
+
+        <img src="images/citra.png" alt="Citra Funtrip Lampung">
+
+    </div>
+
+</div>
+
+
+<a 
+href="https://wa.me/6282281354343?text=Halo%20Citra,%20saya%20ingin%20konsultasi%20trip"
+target="_blank"
+class="citra-floating"
+id="citraFloating"
+>
+
+    <div class="citra-chat">
+        Halo, namaku Citra 👋<br>
+        Klik untuk konsultasi
+    </div>
+
+    <img src="images/citra.png" alt="Citra Contact Person">
+
+</a>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const citraWelcome = document.getElementById("citraWelcome");
+    const citraFloating = document.getElementById("citraFloating");
+    const citraClose = document.getElementById("citraClose");
+
+    const navType = performance.getEntriesByType("navigation")[0].type;
+
+    function showFloatingOnly() {
+        if (citraWelcome) citraWelcome.style.display = "none";
+        if (citraFloating) citraFloating.classList.add("show");
+    }
+
+    function closeCitraWelcome() {
+        if (!citraWelcome) return;
+
+        citraWelcome.classList.add("hide");
+
+        setTimeout(function () {
+            citraWelcome.style.display = "none";
+            if (citraFloating) citraFloating.classList.add("show");
+        }, 0);
+    }
+
+    if (navType === "navigate") {
+        setTimeout(closeCitraWelcome, 900000);
+
+        if (citraClose) {
+            citraClose.addEventListener("click", closeCitraWelcome);
+        }
+    } else {
+        showFloatingOnly();
+    }
+});
+</script>
+
+<script>
+function updateSunsetCountdown() {
+  const now = new Date();
+
+  let sunset = new Date();
+  sunset.setHours(17, 55, 0, 0);
+
+  if (now > sunset) {
+    sunset.setDate(sunset.getDate() + 1);
+  }
+
+  const diff = sunset - now;
+
+  const hours = Math.floor(diff / (1000 * 60 * 60));
+  const minutes = Math.floor((diff / (1000 * 60)) % 60);
+  const seconds = Math.floor((diff / 1000) % 60);
+
+  const countdown = document.getElementById("sunsetCountdown");
+
+  if (countdown) {
+    countdown.innerHTML =
+      String(hours).padStart(2, "0") + " : " +
+      String(minutes).padStart(2, "0") + " : " +
+      String(seconds).padStart(2, "0");
+  }
+}
+
+setInterval(updateSunsetCountdown, 1000);
+updateSunsetCountdown();
+
+const counters = document.querySelectorAll(".counter");
+
+counters.forEach(counter => {
+  const target = parseFloat(counter.getAttribute("data-target"));
+  let count = 0;
+  const speed = target / 130;
+
+  function updateCounter() {
+    count += speed;
+
+    if (count < target) {
+      counter.innerText = target % 1 === 0
+        ? Math.ceil(count)
+        : count.toFixed(1);
+
+      requestAnimationFrame(updateCounter);
+    } else {
+      counter.innerText = target % 1 === 0 ? target + "+" : target;
+    }
+  }
+
+  updateCounter();
+});
+
+function updateWorthItStatus() {
+  const statuses = [
+    {
+      status: "🔥 Sangat Worth It",
+      text: "Cuaca stabil, ombak tenang, dan pengunjung lebih sedikit dari biasanya. Hari ini cocok untuk snorkeling, island hopping, dan foto sunset."
+    },
+    {
+      status: "🙂 Lumayan",
+      text: "Cuaca cukup bersahabat, tetapi beberapa spot mungkin sedikit ramai. Masih cocok untuk trip santai dan dokumentasi."
+    },
+    {
+      status: "😴 Kurang Recommended",
+      text: "Kondisi laut atau cuaca kurang ideal. Sebaiknya konsultasikan dulu dengan admin sebelum berangkat."
+    }
+  ];
+
+  const data = statuses[Math.floor(Math.random() * statuses.length)];
+
+  const worthStatus = document.getElementById("worthStatus");
+  const worthText = document.getElementById("worthText");
+
+  if (worthStatus && worthText) {
+    worthStatus.innerText = data.status;
+    worthText.innerText = data.text;
+  }
+}
+
+updateWorthItStatus();
+
+const captions = [
+  "“Senja selalu tahu cara memeluk lelah.”",
+  "“Pantai lagi sepi nih, waktunya healing tanpa distraksi.”",
+  "“Langit, laut, dan sedikit rasa pulang.”",
+  "“Bukan sekadar liburan, ini cara hati bernapas.”",
+  "“Di antara ombak dan angin, aku menemukan tenang.”",
+  "“Kalau rindu punya warna, mungkin warnanya biru laut.”",
+  "“Lampung selalu punya cara bikin ingin kembali.”"
+];
+
+function generateCaption() {
+  const result = document.getElementById("captionResult");
+  const randomCaption = captions[Math.floor(Math.random() * captions.length)];
+
+  if (result) {
+    result.innerText = randomCaption;
+  }
+}
+
+function copyCaption() {
+  const result = document.getElementById("captionResult");
+
+  if (result) {
+    navigator.clipboard.writeText(result.innerText);
+    alert("Caption berhasil disalin!");
+  }
+}
+
+const captionUpload = document.getElementById("captionUpload");
+
+if (captionUpload) {
+  captionUpload.addEventListener("change", function () {
+    generateCaption();
+  });
+}
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 1200,
+    once: false
+  });
+</script>
+
+<script src="funtrip-patch.js"></script>
+<script src="villa-section.js"></script>
+
+</body>
+
+
+</html>

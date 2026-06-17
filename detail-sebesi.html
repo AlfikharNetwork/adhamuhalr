@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Trip Sebesi Krakatau - Funtrip Lampung</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;text-decoration:none;font-family:"Poppins",sans-serif;}
+    body{background:#f8fafc;color:#10221b;overflow-x:hidden;}
+    section{padding:5rem 8%;}
+
+    .back-btn{
+      position:fixed;top:2rem;left:2rem;z-index:100;
+      background:rgba(255,255,255,.9);color:#10221b;
+      padding:.9rem 1.5rem;border-radius:50px;font-weight:800;
+      box-shadow:0 10px 30px rgba(0,0,0,.18);
+    }
+
+    .hero{
+      min-height:82vh;display:flex;align-items:center;color:white;
+      background:
+        linear-gradient(to right,rgba(0,0,0,.72),rgba(0,0,0,.35)),
+        url("images/sebesibanner.avif");
+      background-size:cover;background-position:center;
+    }
+
+    .hero-content{max-width:760px;}
+
+    .badge{
+      display:inline-block;background:rgba(255,255,255,.18);
+      border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(10px);
+      padding:.8rem 1.6rem;border-radius:50px;font-weight:800;margin-bottom:1.4rem;
+    }
+
+    .hero h1{
+      font-family:"Playfair Display",serif;
+      font-size:4.6rem;line-height:1.05;margin-bottom:1.2rem;
+    }
+
+    .hero p{
+      font-size:1.15rem;line-height:1.8;color:#e5e7eb;max-width:660px;
+    }
+
+    .hero-actions{margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;}
+    .wa-btn,.detail-btn{padding:1rem 1.8rem;border-radius:50px;font-weight:800;}
+    .wa-btn{background:linear-gradient(135deg,#16a34a,#0ea5e9);color:white;}
+    .detail-btn{background:white;color:#10221b;}
+
+    .section-title{
+      text-align:center;font-family:"Playfair Display",serif;
+      font-size:3rem;margin-bottom:2.5rem;
+    }
+
+    .quick-wrapper{margin-top:-4rem;position:relative;z-index:5;padding-top:0;}
+    .quick-info{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+
+    .info-card{
+      background:white;padding:1.5rem;border-radius:1.5rem;
+      box-shadow:0 1rem 3rem rgba(15,23,42,.12);text-align:center;
+    }
+
+    .info-card i{
+      width:48px;height:48px;display:grid;place-items:center;
+      margin:0 auto .8rem;border-radius:50%;
+      background:linear-gradient(135deg,#16a34a,#0ea5e9);
+      color:white;font-size:1.2rem;
+    }
+
+    .info-card h3{font-size:1.05rem;margin-bottom:.3rem;}
+    .info-card p{font-size:.92rem;color:#475569;line-height:1.5;}
+
+    .price-section{
+      background:
+        linear-gradient(rgba(255,255,255,.78),rgba(255,255,255,.78)),
+        url("images/bgpaket.png");
+      background-size:cover;background-position:center;
+    }
+
+    .price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
+
+    .price-card{
+      background:rgba(255,255,255,.88);backdrop-filter:blur(10px);
+      padding:2rem;border-radius:1.8rem;text-align:center;
+      box-shadow:0 1rem 3rem rgba(15,23,42,.1);
+      border:1px solid rgba(14,165,233,.16);position:relative;
+    }
+
+    .price-card.popular{border:2px solid #16a34a;transform:translateY(-8px);}
+
+    .popular-badge{
+      position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+      background:#16a34a;color:white;padding:.45rem 1rem;
+      border-radius:50px;font-size:.8rem;font-weight:800;
+    }
+
+    .price-card small{color:#64748b;font-weight:700;}
+    .price-card h3{font-size:2.4rem;margin:.6rem 0;color:#16a34a;}
+    .price-card p{color:#475569;font-size:.95rem;}
+
+    .compact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+
+    .glass-card{
+      background:white;border-radius:2rem;padding:2rem;
+      box-shadow:0 1.5rem 4rem rgba(15,23,42,.08);
+      border:1px solid rgba(148,163,184,.18);
+    }
+
+    .destination-mini{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:1rem;
+    }
+
+    .destination-item{
+      position:relative;height:145px;border-radius:1.3rem;overflow:hidden;
+    }
+
+    .destination-item img{
+      width:100%;height:100%;object-fit:cover;
+    }
+
+    .destination-item span{
+      position:absolute;left:1rem;bottom:1rem;color:white;font-weight:800;z-index:2;
+      text-shadow:0 4px 14px rgba(0,0,0,.8);
+    }
+
+    .destination-item::after{
+      content:"";position:absolute;inset:0;
+      background:linear-gradient(to top,rgba(0,0,0,.55),transparent);
+    }
+
+    .facility-list{
+      display:grid;grid-template-columns:repeat(2,1fr);
+      gap:.8rem;list-style:none;
+    }
+
+    .facility-list li{
+      background:#f1f5f9;padding:.9rem 1rem;border-radius:1rem;
+      color:#334155;font-weight:600;font-size:.95rem;
+    }
+
+    .timeline{display:grid;gap:.8rem;}
+
+    .timeline-item{
+      display:grid;grid-template-columns:115px 1fr;gap:1rem;
+      background:#f8fafc;padding:.9rem 1rem;border-radius:1rem;
+      border-left:4px solid #0ea5e9;
+    }
+
+    .timeline-item strong{color:#0ea5e9;font-size:.9rem;}
+    .timeline-item span{color:#334155;font-size:.95rem;line-height:1.5;}
+
+    .addon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+
+    .addon-card{
+      background:white;padding:1.5rem;border-radius:1.5rem;
+      box-shadow:0 1rem 3rem rgba(15,23,42,.08);
+      border:1px solid rgba(148,163,184,.18);
+    }
+
+    .addon-card h3{font-size:1.1rem;margin-bottom:.4rem;}
+    .addon-card p{color:#64748b;font-size:.9rem;line-height:1.5;}
+    .addon-card .price{margin-top:.8rem;color:#16a34a;font-weight:900;font-size:1.1rem;}
+
+    .catalog-gallery{background:#eef7f5;}
+    .catalog-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;}
+
+    .catalog-card{
+      background:white;padding:.6rem;border-radius:1.4rem;
+      box-shadow:0 1rem 3rem rgba(15,23,42,.1);
+    }
+
+    .catalog-card img{
+      width:100%;height:420px;object-fit:cover;object-position:top;
+      border-radius:1rem;display:block;
+    }
+
+    .cta{
+      margin:4rem 8%;padding:3.5rem 2rem;border-radius:2rem;
+      text-align:center;color:white;
+      background:
+        linear-gradient(135deg,rgba(22,163,74,.92),rgba(14,165,233,.92)),
+        url("images/sebesibanner.avif");
+      background-size:cover;background-position:center;
+    }
+
+    .cta h2{font-family:"Playfair Display",serif;font-size:3rem;margin-bottom:1rem;}
+    .cta p{max-width:650px;margin:0 auto 2rem;line-height:1.7;}
+    .cta .wa-btn{display:inline-block;background:white;color:#16a34a;}
+
+    @media(max-width:991px){
+      .quick-info,.price-grid,.catalog-grid,.addon-grid{grid-template-columns:repeat(2,1fr);}
+      .compact-grid{grid-template-columns:1fr;}
+      .hero h1{font-size:3.5rem;}
+    }
+
+    @media(max-width:600px){
+      section{padding:4rem 2rem;}
+      .hero{padding:7rem 2rem 4rem;}
+      .hero h1{font-size:3rem;}
+      .quick-info,.price-grid,.catalog-grid,.addon-grid,.destination-mini,.facility-list{grid-template-columns:1fr;}
+      .catalog-card img{height:auto;}
+      .timeline-item{grid-template-columns:1fr;}
+      .cta{margin:3rem 2rem;}
+    }
+  </style>
+</head>
+
+<body>
+
+<a href="pantai.html#shop" class="back-btn">← Kembali</a>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="badge">Open Trip • 3 Hari 2 Malam • Start Palembang & Jakarta</span>
+
+    <h1>Open Trip Pulau Sebesi Krakatau</h1>
+
+    <p>
+      Explore Pulau Sebesi Lampung Selatan dengan pengalaman 3 hari 2 malam.
+      Nikmati Pulau Umang, Pulau Sebuku, view Anak Krakatau, snorkeling, sunset,
+      homestay, dan dokumentasi drone bersama Funtrip Lampung.
+    </p>
+
+    <div class="hero-actions">
+      <a href="https://wa.me/6282281354343" target="_blank" class="wa-btn">Booking WhatsApp</a>
+      <a href="#harga" class="detail-btn">Lihat Harga</a>
+    </div>
+  </div>
+</section>
+
+<section class="quick-wrapper">
+  <div class="quick-info">
+    <div class="info-card">
+      <i class="fas fa-clock"></i>
+      <h3>Durasi</h3>
+      <p>3 Hari 2 Malam</p>
+    </div>
+
+    <div class="info-card">
+      <i class="fas fa-map-marker-alt"></i>
+      <h3>Start Trip</h3>
+      <p>Palembang, Jakarta & Lampung</p>
+    </div>
+
+    <div class="info-card">
+      <i class="fas fa-mountain"></i>
+      <h3>Highlight</h3>
+      <p>Krakatau View & Island Hopping</p>
+    </div>
+
+    <div class="info-card">
+      <i class="fas fa-camera"></i>
+      <h3>Dokumentasi</h3>
+      <p>Drone / SLR / GoPro</p>
+    </div>
+  </div>
+</section>
+
+<section class="price-section" id="harga">
+  <h2 class="section-title">Harga Open Trip Sebesi</h2>
+
+  <div class="price-grid">
+    <div class="price-card">
+      <small>Start Dermaga Canti</small>
+      <h3>Rp 450K</h3>
+      <p>per orang</p>
+    </div>
+
+    <div class="price-card popular">
+      <span class="popular-badge">Best Seller</span>
+      <small>Pelabuhan Merak</small>
+      <h3>Rp 500K</h3>
+      <p>per orang</p>
+    </div>
+
+    <div class="price-card">
+      <small>Start Jakarta & Bandar Lampung</small>
+      <h3>Rp 700K</h3>
+      <p>per orang</p>
+    </div>
+
+    <div class="price-card">
+      <small>Start Palembang</small>
+      <h3>Rp 900K</h3>
+      <p>per orang</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="compact-grid">
+    <div class="glass-card">
+      <h2 class="section-title">Destinasi Trip</h2>
+
+      <div class="destination-mini">
+        <div class="destination-item">
+          <img src="images/krakatauview.jfif" alt="Krakatau View">
+          <span>Krakatau View</span>
+        </div>
+
+        <div class="destination-item">
+          <img src="images/pulausebuku.jfif" alt="Pulau Sebuku">
+          <span>Pulau Sebuku</span>
+        </div>
+
+        <div class="destination-item">
+          <img src="images/bandaneira.jfif" alt="Banda Neira Lampung">
+          <span>Banda Neira Lampung</span>
+        </div>
+
+        <div class="destination-item">
+          <img src="images/pulauumang.jfif" alt="Pulau Umang">
+          <span>Pulau Umang</span>
+        </div>
+
+        <div class="destination-item">
+          <img src="images/snorkeling.jpg" alt="Snorkeling">
+          <span>Snorkeling</span>
+        </div>
+
+        <div class="destination-item">
+          <img src="images/sunset.jpg" alt="Sunset">
+          <span>Sunset</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass-card">
+      <h2 class="section-title">Fasilitas Include</h2>
+
+      <ul class="facility-list">
+        <li>🚐 Transport PP</li>
+        <li>⛵ Kapal Explore Pulau</li>
+        <li>👕 Life Jacket</li>
+        <li>🏷️ Tiket & Retribusi</li>
+        <li>🕺 Guide Lokal</li>
+        <li>🏠 Homestay Non AC</li>
+        <li>📷 Drone / SLR / GoPro</li>
+        <li>🍛 Makan 4x Prasmanan</li>
+        <li>💉 P3K & Asuransi</li>
+        <li>🥛 Air Mineral</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="compact-grid">
+    <div class="glass-card">
+      <h2 class="section-title">Itinerary Ringkas</h2>
+
+      <div class="timeline">
+        <div class="timeline-item"><strong>Day 1</strong><span>Meeting point Jakarta dan Palembang menuju Merak.</span></div>
+        <div class="timeline-item"><strong>Day 2</strong><span>Perjalanan menuju Canti, prepare kapal, lalu menyeberang ke pulau.</span></div>
+        <div class="timeline-item"><strong>08:00</strong><span>Menuju Pulau Sebuku Kecil.</span></div>
+        <div class="timeline-item"><strong>10:00</strong><span>Snorkeling Caligi dan Cemara.</span></div>
+        <div class="timeline-item"><strong>12:00</strong><span>Check-in penginapan dan makan siang.</span></div>
+        <div class="timeline-item"><strong>15:00</strong><span>Explore Pulau Umang dan menikmati sunset.</span></div>
+        <div class="timeline-item"><strong>Day 3</strong><span>Sunrise, explore GAK / Anak Krakatau, lalu kembali ke Dermaga Canti.</span></div>
+        <div class="timeline-item"><strong>14:00</strong><span>Perjalanan kembali dan trip selesai.</span></div>
+      </div>
+    </div>
+
+    <div class="glass-card">
+      <h2 class="section-title">Fasilitas Tambahan</h2>
+
+      <div class="addon-grid">
+        <div class="addon-card">
+          <h3>Kano Transparan</h3>
+          <p>15 menit</p>
+          <div class="price">Rp 200K</div>
+        </div>
+
+        <div class="addon-card">
+          <h3>Kano Modern</h3>
+          <p>15 menit</p>
+          <div class="price">Rp 100K</div>
+        </div>
+
+        <div class="addon-card">
+          <h3>Sewa Snorkeling</h3>
+          <p>2 hari</p>
+          <div class="price">Rp 75K</div>
+        </div>
+
+        <div class="addon-card">
+          <h3>Kelapa Muda</h3>
+          <p>per buah</p>
+          <div class="price">Rp 15K</div>
+        </div>
+
+        <div class="addon-card">
+          <h3>Upgrade Kamar Non AC</h3>
+          <p>opsional</p>
+          <div class="price">Rp 500K</div>
+        </div>
+
+        <div class="addon-card">
+          <h3>Upgrade Kamar Villa AC</h3>
+          <p>opsional</p>
+          <div class="price">Rp 750K</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="catalog-gallery">
+  <h2 class="section-title">Katalog Open Trip Sebesi</h2>
+
+  <div class="catalog-grid">
+    <div class="catalog-card">
+      <img src="images/sebesikatalog1.png" alt="Open Trip Pulau Sebesi">
+    </div>
+
+    <div class="catalog-card">
+      <img src="images/sebesikatalog2.png" alt="Price List Pulau Sebesi">
+    </div>
+
+    <div class="catalog-card">
+      <img src="images/sebesikatalog3.png" alt="Destinasi Pulau Sebesi">
+    </div>
+
+    <div class="catalog-card">
+      <img src="images/sebesikatalog4.png" alt="Itinerary Pulau Sebesi">
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>Siap Explore Sebesi Krakatau?</h2>
+  <p>
+    Booking open trip Sebesi sekarang dan nikmati pengalaman 3 hari 2 malam,
+    island hopping, snorkeling, sunset, dan view Anak Krakatau bersama Funtrip Lampung.
+  </p>
+  <a href="https://wa.me/6282281354343" target="_blank" class="wa-btn">Booking Sekarang</a>
+</div>
+
+</body>
+</html>
